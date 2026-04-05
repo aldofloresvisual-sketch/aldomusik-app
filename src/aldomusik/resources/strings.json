@@ -1,0 +1,6 @@
+{
+  "es": { "welcome": "Bienvenido al Arpa de Oro", "download": "Descargar" },
+  "ru": { "welcome": "Добро пожаловать в Золотую Арфу", "download": "Скачать" },
+  "zh": { "welcome": "欢迎来到金竖琴", "download": "下载" },
+  "ja": { "welcome": "黄金のハープへようこそ", "download": "ダウンロード" }
+}
