@@ -27,8 +27,7 @@ class AldoMusik(toga.App):
         main_box = toga.Box(style=Pack(direction=COLUMN))
 
         # El WebView (Tu portal de música)
-        self.webview = toga.WebView(
-            url="https://aldofloresvisual-sketch.github.io/aldomusik/",
+        self.webview = toga.WebView(url="https://aldofloresvisual-sketch.github.io/README.md/", style=Pack(flex=1))
             style=Pack(flex=1)
         )
 
